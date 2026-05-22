@@ -1,0 +1,14 @@
+﻿/node_modules/
+/package-lock.json
+/npm-debug.log*
+/yarn-debug.log*
+/yarn-error.log*
+/pnpm-lock.yaml
+.DS_Store
+Thumbs.db
+*.log
+
+# Keep the intentionally malicious fixture used by the PoC.
+!victim-project/node_modules/
+!victim-project/node_modules/evil-pkg/
+!victim-project/node_modules/evil-pkg/package.json

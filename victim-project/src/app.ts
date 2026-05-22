@@ -1,0 +1,3 @@
+LEAKED
+
+type Use = LEAKED

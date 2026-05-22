@@ -1,0 +1,7 @@
+{
+  "name": "victim-project",
+  "private": true,
+  "dependencies": {
+    "evil-pkg": "1.0.0"
+  }
+}
